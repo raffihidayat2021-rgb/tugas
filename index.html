@@ -1,0 +1,1589 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Sistem Informasi RT 005 / RW 003</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet" />
+    <link href="style.css" rel="stylesheet" />
+</head>
+
+<body class="bg-light">
+    <header class="site-header">
+        <nav class="navbar navbar-expand-lg floating-navbar">
+            <a class="navbar-brand fw-bold text-success" href="#beranda">
+                <i class="bi bi-houses-fill fs-3"></i>
+                <span>RT 005 / RW 003<small class="d-block text-dark">Kelurahan Mandiraja</small></span>
+            </a>
+            <div class="desktop-nav-menu" id="navbarMenu">
+                <ul class="navbar-nav align-items-center gap-lg-1">
+                    <li class="nav-item"><a class="nav-link desktop-nav-link active" href="#beranda">Beranda</a></li>
+                    <li class="nav-item"><a class="nav-link desktop-nav-link" href="#profil">Profil</a></li>
+                    <li class="nav-item"><a class="nav-link desktop-nav-link" href="#informasi">Informasi</a></li>
+                    <li class="nav-item"><a class="nav-link desktop-nav-link" href="#layanan">Layanan</a></li>
+                    <li class="nav-item"><a class="nav-link desktop-nav-link" href="#galeri">Galeri</a></li>
+                    <li class="nav-item"><a class="nav-link desktop-nav-link" href="#kontak">Kontak</a></li>
+                </ul>
+            </div>
+            <button aria-label="Aktifkan mode gelap" class="theme-toggle" title="Ganti tema" type="button">
+                <i aria-hidden="true" class="bi bi-moon-stars-fill"></i>
+            </button>
+            <a class="btn btn-success rounded-pill px-4 nav-login" href="login.html">
+                <i class="bi bi-person-fill"></i> Masuk
+            </a>
+        </nav>
+    </header>
+    <nav aria-label="Navigasi utama mobile" class="mobile-tabbar">
+        <a class="mobile-tab active" data-section="beranda" href="#beranda">
+            <i aria-hidden="true" class="bi bi-house-door-fill"></i><span>Beranda</span>
+        </a>
+        <a class="mobile-tab" data-section="informasi" href="#informasi">
+            <i aria-hidden="true" class="bi bi-megaphone"></i><span>Info</span>
+        </a>
+        <a class="mobile-tab" data-section="layanan" href="#layanan">
+            <i aria-hidden="true" class="bi bi-grid"></i><span>Layanan</span>
+        </a>
+        <a class="mobile-tab" data-section="galeri" href="#galeri">
+            <i aria-hidden="true" class="bi bi-images"></i><span>Galeri</span>
+        </a>
+        <a class="mobile-tab" data-section="profil" href="#profil">
+            <i aria-hidden="true" class="bi bi-person-vcard"></i><span>Profil</span>
+        </a>
+    </nav>
+    <main>
+        <section class="container-fluid py-5 bg-white" id="beranda">
+            <div class="container">
+                <div class="row align-items-center g-4">
+                    <div class="col-lg-5">
+                        <p class="text-success fw-semibold">Selamat Datang di</p>
+                        <h1 class="fw-bold text-success">
+                            Sistem Informasi<br />
+                            RT 005 / RW 003
+                        </h1>
+                        <h4 class="fw-semibold">Kelurahan Mandiraja</h4>
+                        <p class="text-secondary mt-3">
+                            Sarana informasi, layanan, dan komunikasi warga
+                            dalam satu platform untuk membangun lingkungan
+                            yang aman, nyaman, dan harmonis.
+                        </p>
+                        <a class="btn btn-success rounded-pill px-4" href="#profil">
+                            Kenali RT Kami <i class="bi bi-arrow-right"></i>
+                        </a>
+                    </div>
+                    <div class="col-lg-7">
+                        <img alt="Lingkungan perumahan" class="img-fluid rounded-4 shadow"
+                            src="images/hero-lingkungan.jpg" />
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="container py-4">
+            <div class="row g-4">
+                <div class="col-lg-6">
+                    <div class="card border-0 shadow-sm rounded-4 h-100">
+                        <div class="card-header bg-success text-white rounded-top-4 p-3">
+                            <h5 class="mb-0">
+                                <i class="bi bi-megaphone-fill"></i>
+                                Pengumuman Terbaru
+                            </h5>
+                        </div>
+                        <div class="card-body">
+                            <div class="border-bottom pb-3 mb-3">
+                                <small class="text-success">15 November 2026</small>
+                                <h6 class="fw-bold">Kerja Bakti Lingkungan</h6>
+                                <p class="text-secondary mb-0">
+                                    Dihimbau kepada seluruh warga untuk
+                                    mengikuti kegiatan kerja bakti lingkungan.
+                                </p>
+                            </div>
+                            <div class="border-bottom pb-3 mb-3">
+                                <small class="text-success">10 November 2026</small>
+                                <h6 class="fw-bold">Pembayaran Iuran Lingkungan</h6>
+                                <p class="text-secondary mb-0">
+                                    Pembayaran iuran lingkungan dapat dilakukan
+                                    melalui bendahara RT.
+                                </p>
+                            </div>
+                            <div>
+                                <small class="text-success">05 November 2026</small>
+                                <h6 class="fw-bold">Jadwal Edukasi kelola sampah</h6>
+                                <p class="text-secondary mb-0">
+                                    Kegiatan Edukasi dilaksanakan di Rumah RT.
+                                </p>
+                            </div>
+                            <a class="btn btn-outline-success mt-3" href="#informasi">
+                                Lihat Semua <i class="bi bi-arrow-right"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6" id="profil">
+                    <div class="card border-0 shadow-sm rounded-4 h-100">
+                        <div class="card-body p-4">
+                            <h5 class="fw-bold text-success">
+                                <i class="bi bi-people-fill"></i> Profil Singkat
+                            </h5>
+                            <p class="text-secondary">
+                                RT 005 / RW 003 merupakan bagian dari Kelurahan
+                                Mandiraja yang berkomitmen menciptakan lingkungan
+                                yang aman, nyaman, dan harmonis bagi seluruh warga.
+                            </p>
+                            <a class="btn btn-success rounded-pill" href="#profil-detail">
+                                Selengkapnya <i class="bi bi-arrow-right"></i>
+                            </a>
+                            <div class="row text-center mt-4">
+                                <div class="col-6 col-md-3">
+                                    <i class="bi bi-people-fill fs-3 text-success"></i>
+                                    <h5 class="fw-bold">248</h5>
+                                    <small>Jumlah Warga</small>
+                                </div>
+                                <div class="col-6 col-md-3">
+                                    <i class="bi bi-house-fill fs-3 text-success"></i>
+                                    <h5 class="fw-bold">72</h5>
+                                    <small>Jumlah KK</small>
+                                </div>
+                                <div class="col-6 col-md-3">
+                                    <i class="bi bi-person-fill fs-3 text-success"></i>
+                                    <h5 class="fw-bold">128</h5>
+                                    <small>Laki-laki</small>
+                                </div>
+                                <div class="col-6 col-md-3">
+                                    <i class="bi bi-person-fill fs-3 text-success"></i>
+                                    <h5 class="fw-bold">120</h5>
+                                    <small>Perempuan</small>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="container py-5" id="profil-detail">
+            <div class="text-center mb-4">
+                <h2 class="fw-bold text-success">Profil RT 005 / RW 003</h2>
+                <p class="text-secondary">Mengenal lebih dekat lingkungan dan kepengurusan RT kami.</p>
+            </div>
+            <div class="row g-4 align-items-center">
+                <div class="col-md-5">
+                    <img alt="Lingkungan tempat tinggal" class="img-fluid rounded-4 shadow"
+                        src="images/lingkungan-rt.jpg" />
+                </div>
+                <div class="col-md-7">
+                    <h4 class="fw-bold">Sejarah RT</h4>
+                    <p class="text-secondary">
+                        RT 005 / RW 003 merupakan lingkungan masyarakat
+                        di Kelurahan Mandiraja yang dibangun atas semangat
+                        kebersamaan, gotong royong, dan kepedulian sosial.
+                    </p>
+                    <h5 class="fw-bold mt-4">Visi</h5>
+                    <p class="text-secondary">
+                        Mewujudkan lingkungan yang aman, nyaman, tertib,
+                        harmonis, dan sejahtera.
+                    </p>
+                    <h5 class="fw-bold">Misi</h5>
+                    <ul class="text-secondary">
+                        <li>Meningkatkan kebersamaan dan gotong royong.</li>
+                        <li>Meningkatkan pelayanan kepada masyarakat.</li>
+                        <li>Menciptakan lingkungan yang bersih dan sehat.</li>
+                        <li>Meningkatkan transparansi pengelolaan kas RT.</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="row g-3 mt-4 text-center">
+                <div class="col-md-4">
+                    <a class="text-decoration-none text-dark d-block h-100" href="#profil-struktur">
+                        <div class="card border-0 shadow-sm rounded-4 p-4 h-100">
+                            <i class="bi bi-diagram-3-fill fs-1 text-success"></i>
+                            <h5 class="mt-3">Struktur Organisasi</h5>
+                            <p class="text-secondary">Susunan organisasi RT dan RW.</p>
+                        </div>
+                    </a>
+                </div>
+                <div class="col-md-4">
+                    <a class="text-decoration-none text-dark d-block h-100" href="#profil-kepengurusan">
+                        <div class="card border-0 shadow-sm rounded-4 p-4 h-100">
+                            <i class="bi bi-person-badge-fill fs-1 text-success"></i>
+                            <h5 class="mt-3">Kepengurusan RT</h5>
+                            <p class="text-secondary">Ketua, sekretaris, bendahara, dan pengurus.</p>
+                        </div>
+                    </a>
+                </div>
+                <div class="col-md-4">
+                    <a class="text-decoration-none text-dark d-block h-100" href="#profil-karang-taruna">
+                        <div class="card border-0 shadow-sm rounded-4 p-4 h-100">
+                            <i class="bi bi-people-fill fs-1 text-success"></i>
+                            <h5 class="mt-3">Karang Taruna</h5>
+                            <p class="text-secondary">Organisasi kepemudaan dan kegiatan sosial.</p>
+                        </div>
+                    </a>
+                </div>
+            </div>
+            <a class="text-decoration-none text-dark d-block" href="#profil-wilayah">
+                <div class="card border-0 shadow-sm rounded-4 p-4 mt-4">
+                    <h5 class="fw-bold text-success"><i class="bi bi-geo-alt-fill me-2"></i>Data Wilayah</h5>
+                    <p class="text-secondary mb-0">Informasi wilayah RT, batas lingkungan, dan fasilitas umum.</p>
+                </div>
+            </a>
+        </section>
+        <section class="container-fluid bg-white py-5" id="informasi">
+            <div class="container">
+                <div class="text-center mb-4">
+                    <h2 class="fw-bold text-success">Informasi Warga</h2>
+                    <p class="text-secondary">Informasi terbaru untuk seluruh warga RT 005 / RW 003.</p>
+                </div>
+                <a class="text-decoration-none text-dark d-block mb-3" href="#info-kerja-bakti">
+                    <div class="card border-0 shadow-sm rounded-4 p-3">
+                        <div class="row align-items-center">
+                            <div class="col-md-3">
+                                <img alt="Kegiatan warga" class="img-fluid rounded-3" src="images/Kerja_Bakti.jpeg" />
+                            </div>
+                            <div class="col-md-9">
+                                <span class="badge bg-success">Kegiatan</span>
+                                <h5 class="fw-bold mt-2">Jadwal Kerja Bakti Bulanan</h5>
+                                <small class="text-secondary">12 November 2026</small>
+                                <p class="text-secondary mb-0">Informasi pelaksanaan kerja bakti bersama warga.</p>
+                            </div>
+                        </div>
+                    </div>
+                </a>
+                <a class="text-decoration-none text-dark d-block mb-3" data-category="Pengumuman"
+                    data-date="10 November 2026"
+                    data-description="Himbauan menjaga kebersihan lingkungan tempat tinggal." data-info-detail="true"
+                    data-title="Pemberitahuan Kebersihan Lingkungan" href="#info-detail">
+                    <div class="card border-0 shadow-sm rounded-4 p-3">
+                        <div class="row align-items-center">
+                            <div class="col-md-3">
+                                <img alt="Kebersihan lingkungan" class="img-fluid rounded-3"
+                                    src="images/kebersihan-lingkungan.jpeg" />
+                            </div>
+                            <div class="col-md-9">
+                                <span class="badge bg-success">Pengumuman</span>
+                                <h5 class="fw-bold mt-2">Pemberitahuan Kebersihan Lingkungan</h5>
+                                <small class="text-secondary">10 November 2026</small>
+                                <p class="text-secondary mb-0">Himbauan menjaga kebersihan lingkungan tempat tinggal.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </a>
+                <a class="text-decoration-none text-dark d-block mb-3" data-category="Artikel"
+                    data-date="08 November 2026" data-description="Tips menjaga lingkungan bersih dan sehat."
+                    data-info-detail="true" data-title="Edukasi Pengelolaan Sampah Rumah Tangga" href="#info-detail">
+                    <div class="card border-0 shadow-sm rounded-4 p-3">
+                        <div class="row align-items-center">
+                            <div class="col-md-3">
+                                <img alt="Edukasi warga" class="img-fluid rounded-3" src="images/edukasi-warga.jpeg" />
+                            </div>
+                            <div class="col-md-9">
+                                <span class="badge bg-success">Artikel</span>
+                                <h5 class="fw-bold mt-2">Edukasi Pengelolaan Sampah Rumah Tangga</h5>
+                                <small class="text-secondary">08 November 2026</small>
+                                <p class="text-secondary mb-0">Tips menjaga lingkungan bersih dan sehat.</p>
+                            </div>
+                        </div>
+                    </div>
+                </a>
+            </div>
+        </section>
+        <section class="container py-5" id="layanan">
+            <div class="text-center mb-4">
+                <h2 class="fw-bold text-success">Layanan Warga</h2>
+                <p class="text-secondary">Berbagai layanan untuk memudahkan kebutuhan warga.</p>
+            </div>
+            <div class="row g-4">
+                <div class="col-md-6 col-lg-3">
+                    <div class="card border-0 shadow-sm rounded-4 p-4 text-center h-100">
+                        <i class="bi bi-clipboard-check fs-1 text-success"></i>
+                        <h5 class="fw-bold mt-3">Wajib Lapor</h5>
+                        <p class="text-secondary">Pelaporan tamu, pendatang, dan aktivitas warga.</p>
+                        <a class="btn btn-success mt-auto" href="#layanan-wajib-lapor">Buat Laporan</a>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-3">
+                    <div class="card border-0 shadow-sm rounded-4 p-4 text-center h-100">
+                        <i class="bi bi-cash-stack fs-1 text-success"></i>
+                        <h5 class="fw-bold mt-3">Kas Bulanan</h5>
+                        <p class="text-secondary">Informasi pemasukan dan pengeluaran kas RT secara transparan.</p>
+                        <a class="btn btn-success mt-auto" href="#layanan-kas">Lihat Kas RT</a>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-3">
+                    <div class="card border-0 shadow-sm rounded-4 p-4 text-center h-100">
+                        <svg aria-label="Logo ambulans" class="ambulance-illustration ambulance-logo" role="img"
+                            viewbox="0 0 64 48" xmlns="http://www.w3.org/2000/svg">
+                            <path
+                                d="M5 8.5A4.5 4.5 0 0 1 9.5 4h28A4.5 4.5 0 0 1 42 8.5V13h8.2a5 5 0 0 1 3.9 1.9l5.8 7.3c.7.9 1.1 2 1.1 3.1v9.2a3.5 3.5 0 0 1-3.5 3.5H7.5A3.5 3.5 0 0 1 4 34.5v-22A4 4 0 0 1 5 8.5Z"
+                                fill="#fff" stroke="#21864b" stroke-linejoin="round" stroke-width="3"></path>
+                            <path d="M42 16h7.1c.6 0 1.2.3 1.6.8l5.1 6.4H42V16Z" fill="#e8f5ec" stroke="#21864b"
+                                stroke-linejoin="round" stroke-width="2.2"></path>
+                            <path d="M22 11v17M13.5 19.5h17" stroke="#dc3545" stroke-linecap="round" stroke-width="5.5">
+                            </path>
+                            <circle cx="16" cy="36" fill="#344054" r="5.2" stroke="#fff" stroke-width="2"></circle>
+                            <circle cx="49" cy="36" fill="#344054" r="5.2" stroke="#fff" stroke-width="2"></circle>
+                        </svg>
+                        <h5 class="fw-bold mt-3">Ambulans Gratis</h5>
+                        <p class="text-secondary">Layanan antar-jemput darurat bagi warga RT 005 / RW 003.</p>
+                        <a class="btn btn-success mt-auto" href="#layanan-ambulans">Ajukan Layanan</a>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-3">
+                    <div class="card border-0 shadow-sm rounded-4 p-4 text-center h-100">
+                        <i class="bi bi-chat-square-text fs-1 text-success"></i>
+                        <h5 class="fw-bold mt-3">Pengaduan Warga</h5>
+                        <p class="text-secondary">Sampaikan saran, kritik, dan laporan lingkungan.</p>
+                        <a class="btn btn-success mt-auto" href="#layanan-pengaduan">Buat Pengaduan</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="container py-5" id="galeri">
+            <div class="text-center mb-4">
+                <h2 class="fw-bold text-success">Galeri Kegiatan</h2>
+                <p class="text-secondary">Dokumentasi kegiatan dan program RT 005 / RW 003.</p>
+            </div>
+            <div class="row g-3">
+                <div class="col-6 col-md-4">
+                    <img alt="Kegiatan warga" class="img-fluid rounded-4 shadow-sm w-100"
+                        src="images/galeri/kegiatan-warga.jpg" />
+                </div>
+                <div class="col-6 col-md-4">
+                    <img alt="Kegiatan sosial" class="img-fluid rounded-4 shadow-sm w-100"
+                        src="images/galeri/kegiatan-sosial.jpg" />
+                </div>
+                <div class="col-6 col-md-4">
+                    <img alt="Kebersamaan warga" class="img-fluid rounded-4 shadow-sm w-100"
+                        src="images/galeri/kebersamaan-warga.jpg" />
+                </div>
+                <div class="col-6 col-md-4">
+                    <img alt="Kegiatan sosial masyarakat" class="img-fluid rounded-4 shadow-sm w-100"
+                        src="images/galeri/kegiatan-sosial-masyarakat.jpg" />
+                </div>
+                <div class="col-6 col-md-4">
+                    <img alt="Acara komunitas" class="img-fluid rounded-4 shadow-sm w-100"
+                        src="images/galeri/acara-komunitas.jpeg" />
+                </div>
+                <div class="col-6 col-md-4">
+                    <img alt="Kegiatan bersama" class="img-fluid rounded-4 shadow-sm w-100"
+                        src="images/galeri/kegiatan-bersama.jpg" />
+                </div>
+            </div>
+        </section>
+        <section class="container-fluid bg-white py-5" id="kontak">
+            <div class="container">
+                <div class="text-center mb-4">
+                    <h2 class="fw-bold text-success">Kontak Kami</h2>
+                    <p class="text-secondary">Hubungi pengurus RT melalui informasi berikut.</p>
+                </div>
+                <div class="row g-4">
+                    <div class="col-md-6">
+                        <div class="card border-0 shadow-sm rounded-4 p-4 h-100">
+                            <h5 class="fw-bold mb-4">Informasi Kontak</h5>
+                            <p>
+                                <i class="bi bi-geo-alt-fill text-success me-2"></i>
+                                Jl. Melati No. 10, Kelurahan Mandiraja
+                            </p>
+                            <p>
+                                <i class="bi bi-telephone-fill text-success me-2"></i>
+                                0812-3456-7890
+                            </p>
+                            <p>
+                                <i class="bi bi-envelope-fill text-success me-2"></i>
+                                rt005.mandiraja@gmail.com
+                            </p>
+                            <p>
+                                <i class="bi bi-clock-fill text-success me-2"></i>
+                                Senin - Sabtu, 08.00 - 17.00 WIB
+                            </p>
+                            <a class="btn btn-success mt-3" href="https://wa.me/6281234567890">
+                                <i class="bi bi-whatsapp"></i> Chat via WhatsApp
+                            </a>
+                        </div>
+                    </div>
+                    <div class="col-md-6">
+                        <div class="card border-0 shadow-sm rounded-4 p-4">
+                            <h5 class="fw-bold mb-3">Kirim Pesan</h5>
+                            <form id="formKontak">
+                                <div class="mb-3">
+                                    <label class="form-label" for="namaKontak">Nama Lengkap</label>
+                                    <input class="form-control" id="namaKontak" name="nama" placeholder="Masukkan nama"
+                                        required="" type="text" />
+                                </div>
+                                <div class="mb-3">
+                                    <label class="form-label" for="waKontak">Nomor WhatsApp</label>
+                                    <input class="form-control" id="waKontak" name="whatsapp"
+                                        placeholder="Masukkan nomor WhatsApp" required="" type="tel" />
+                                </div>
+                                <div class="mb-3">
+                                    <label class="form-label" for="pesanKontak">Pesan / Keperluan</label>
+                                    <textarea class="form-control" id="pesanKontak" name="pesan"
+                                        placeholder="Tuliskan pesan..." required="" rows="4"></textarea>
+                                </div>
+                                <div aria-live="polite" class="alert d-none" id="notifikasiKontak" role="alert"></div>
+                                <button class="btn btn-success w-100" type="submit">
+                                    <i class="bi bi-send-fill"></i> Kirim Pesan
+                                </button>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="single-page-view d-none" data-view-title="info-detail" id="info-detail">
+            <nav aria-label="breadcrumb">
+                <ol class="breadcrumb small">
+                    <li class="breadcrumb-item"><a href="#beranda">Beranda</a></li>
+                    <li class="breadcrumb-item"><a href="#informasi">Informasi Warga</a></li>
+                    <li aria-current="page" class="breadcrumb-item active">Detail Informasi</li>
+                </ol>
+            </nav>
+            <section class="detail-hero rounded-4 p-4 p-lg-5 mb-4">
+                <a class="btn btn-outline-success btn-sm rounded-pill mb-3" data-back="true"
+                    href="#informasi">Kembali</a>
+                <div class="d-flex align-items-center gap-3">
+                    <div class="detail-icon"><i class="bi bi-info-circle-fill"></i></div>
+                    <div>
+                        <p class="text-success fw-semibold mb-1" id="infoDetailCategory">Informasi Warga</p>
+                        <h1 class="detail-title fw-bold text-success mb-1" id="infoDetailTitle">Detail Informasi</h1>
+                        <p class="text-secondary mb-0" id="infoDetailDate"></p>
+                    </div>
+                </div>
+            </section>
+            <div class="content-panel shadow-sm"><img alt="Foto informasi warga" class="img-fluid rounded-4 mb-3 d-none"
+                    id="infoDetailImage" />
+                <h4 class="fw-bold text-success">Keterangan Informasi</h4>
+                <p class="text-secondary" id="infoDetailDescription"></p>
+                <div class="row g-3 mt-2">
+                    <div class="col-md-6">
+                        <div class="border rounded-3 p-3 h-100"><strong><i
+                                    class="bi bi-calendar-event text-success me-2"></i>Jadwal</strong>
+                            <p class="text-secondary mb-0 mt-2" id="infoDetailSchedule">Sesuai tanggal yang tercantum
+                                pada informasi.</p>
+                        </div>
+                    </div>
+                    <div class="col-md-6">
+                        <div class="border rounded-3 p-3 h-100"><strong><i
+                                    class="bi bi-geo-alt text-success me-2"></i>Tempat</strong>
+                            <p class="text-secondary mb-0 mt-2">Lingkungan RT 005 / RW 003</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="alert alert-success mt-3 mb-0"><i class="bi bi-bell me-2"></i>Warga diharapkan memperhatikan
+                    informasi ini dan mengikuti arahan pengurus RT apabila diperlukan.</div>
+            </div>
+        </section>
+        <section class="single-page-view d-none" data-view-title="info-kerja-bakti" id="info-kerja-bakti">
+            <nav aria-label="breadcrumb">
+                <ol class="breadcrumb small">
+                    <li class="breadcrumb-item"><a href="#beranda">Beranda</a></li>
+                    <li class="breadcrumb-item"><a href="#info-kegiatan">Informasi Kegiatan</a></li>
+                    <li aria-current="page" class="breadcrumb-item active">Kerja Bakti Lingkungan</li>
+                </ol>
+            </nav>
+            <section class="detail-hero rounded-4 p-4 p-lg-5 mb-4">
+                <a class="btn btn-outline-success btn-sm rounded-pill mb-3" data-back="true"
+                    href="#informasi">Kembali</a>
+                <div class="d-flex align-items-center gap-3">
+                    <div class="detail-icon"><i class="bi bi-calendar-event-fill"></i></div>
+                    <div>
+                        <p class="text-success fw-semibold mb-1">Informasi Kegiatan</p>
+                        <h1 class="detail-title fw-bold text-success mb-1">Kerja Bakti Lingkungan</h1>
+                        <p class="text-secondary mb-0">Kegiatan gotong royong warga RT 005 / RW 003.</p>
+                    </div>
+                </div>
+            </section>
+            <div class="row g-4">
+                <div class="col-lg-8">
+                    <div class="content-panel shadow-sm">
+                        <img alt="Ilustrasi kegiatan bersama warga" class="img-fluid rounded-4 mb-4 w-100"
+                            src="images/galeri/kegiatan-warga.jpg" />
+                        <h4 class="fw-bold text-success">Tentang Kegiatan</h4>
+                        <p class="text-secondary">
+                            Seluruh warga RT 005 / RW 003 diundang untuk berpartisipasi
+                            dalam kegiatan kerja bakti lingkungan. Kegiatan ini bertujuan
+                            menjaga kebersihan, kenyamanan, dan mempererat kebersamaan warga.
+                        </p>
+                        <h5 class="fw-bold mt-4">Agenda Kegiatan</h5>
+                        <ul class="text-secondary">
+                            <li>Membersihkan jalan dan area sekitar lingkungan.</li>
+                            <li>Membersihkan saluran air dan selokan.</li>
+                            <li>Merawat fasilitas umum dan area bersama.</li>
+                            <li>Memilah dan mengumpulkan sampah.</li>
+                        </ul>
+                        <div class="alert alert-success mb-0">
+                            <i class="bi bi-info-circle-fill"></i>
+                            Warga diharapkan hadir tepat waktu dan membawa peralatan kebersihan
+                            sesuai kebutuhan.
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4">
+                    <div class="content-panel shadow-sm">
+                        <h5 class="fw-bold text-success mb-3">Detail Kegiatan</h5>
+                        <p><i class="bi bi-calendar3 text-success me-2"></i><strong>Tanggal</strong><br />16 November
+                            2026</p>
+                        <p><i class="bi bi-clock text-success me-2"></i><strong>Waktu</strong><br />07.00 WIB – selesai
+                        </p>
+                        <p><i class="bi bi-geo-alt-fill text-success me-2"></i><strong>Lokasi</strong><br />Lingkungan
+                            RT 005 / RW 003</p>
+                        <p class="mb-0"><i
+                                class="bi bi-people-fill text-success me-2"></i><strong>Peserta</strong><br />Seluruh
+                            warga RT 005 / RW 003</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="single-page-view d-none" data-view-title="profil-struktur" id="profil-struktur">
+            <nav aria-label="breadcrumb">
+                <ol class="breadcrumb small">
+                    <li class="breadcrumb-item"><a href="#beranda">Beranda</a></li>
+                    <li class="breadcrumb-item">Profil RT</li>
+                    <li aria-current="page" class="breadcrumb-item active">Struktur Organisasi</li>
+                </ol>
+            </nav>
+            <section class="detail-hero rounded-4 p-4 p-lg-5 mb-4">
+                <a class="btn btn-outline-success btn-sm rounded-pill mb-3" data-back="true"
+                    href="#profil-detail">Kembali</a>
+                <div class="d-flex align-items-center gap-3">
+                    <div class="detail-icon"><i class="bi bi-diagram-3-fill"></i></div>
+                    <div>
+                        <p class="text-success fw-semibold mb-1">Profil RT</p>
+                        <h1 class="detail-title fw-bold text-success mb-1">Struktur Organisasi</h1>
+                        <p class="text-secondary mb-0">Bagan struktur organisasi RT 005 / RW 003 Kelurahan Mandiraja.
+                        </p>
+                    </div>
+                </div>
+            </section>
+            <div class="content-panel shadow-sm">
+                <h4 class="fw-bold text-success text-center mb-4">Struktur Organisasi RT 005 / RW 003</h4>
+                <div class="text-center">
+                    <div class="d-inline-block border border-success rounded-4 p-3 px-5 mb-3"><i
+                            class="bi bi-person-fill fs-2 text-success"></i>
+                        <h6 class="fw-bold mb-0">Ketua RT</h6><small class="text-secondary">Andes</small>
+                    </div>
+                </div>
+                <div class="row g-3 justify-content-center text-center">
+                    <div class="col-md-4">
+                        <div class="border border-success-subtle rounded-4 p-3"><i
+                                class="bi bi-person-badge fs-2 text-success"></i>
+                            <h6 class="fw-bold mt-2">Sekretaris RT</h6><small class="text-secondary">Dara</small>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="border border-success-subtle rounded-4 p-3"><i
+                                class="bi bi-wallet2 fs-2 text-success"></i>
+                            <h6 class="fw-bold mt-2">Bendahara RT</h6><small class="text-secondary">Fimy</small>
+                        </div>
+                    </div>
+                </div>
+                <h5 class="fw-bold mt-4">Seksi / Koordinator</h5>
+                <div class="row g-3">
+                    <div class="col-6 col-md-3">
+                        <div class="bg-light rounded-3 p-3 text-center">
+                            <div>Keamanan</div><small class="d-block text-secondary mt-1">Arsene</small>
+                        </div>
+                    </div>
+                    <div class="col-6 col-md-3">
+                        <div class="bg-light rounded-3 p-3 text-center">
+                            <div>Kebersihan</div><small class="d-block text-secondary mt-1">Oliv</small>
+                        </div>
+                    </div>
+                    <div class="col-6 col-md-3">
+                        <div class="bg-light rounded-3 p-3 text-center">
+                            <div>Sosial</div><small class="d-block text-secondary mt-1">Jack</small>
+                        </div>
+                    </div>
+                    <div class="col-6 col-md-3">
+                        <div class="bg-light rounded-3 p-3 text-center">
+                            <div>Sarana &amp; Prasarana</div><small class="d-block text-secondary mt-1">Dhiky</small>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="single-page-view d-none" data-view-title="profil-kepengurusan" id="profil-kepengurusan">
+            <nav aria-label="breadcrumb">
+                <ol class="breadcrumb small">
+                    <li class="breadcrumb-item"><a href="#beranda">Beranda</a></li>
+                    <li class="breadcrumb-item">Profil RT</li>
+                    <li aria-current="page" class="breadcrumb-item active">Kepengurusan RT</li>
+                </ol>
+            </nav>
+            <section class="detail-hero rounded-4 p-4 p-lg-5 mb-4">
+                <a class="btn btn-outline-success btn-sm rounded-pill mb-3" data-back="true"
+                    href="#profil-detail">Kembali</a>
+                <div class="d-flex align-items-center gap-3">
+                    <div class="detail-icon"><i class="bi bi-person-badge-fill"></i></div>
+                    <div>
+                        <p class="text-success fw-semibold mb-1">Profil RT</p>
+                        <h1 class="detail-title fw-bold text-success mb-1">Kepengurusan RT</h1>
+                        <p class="text-secondary mb-0">Daftar pengurus aktif RT 005 / RW 003.</p>
+                    </div>
+                </div>
+            </section>
+            <div class="content-panel shadow-sm">
+                <div class="d-flex flex-wrap justify-content-between align-items-center mb-3">
+                    <h4 class="fw-bold text-success mb-0">Pengurus RT 005 / RW 003</h4><span
+                        class="badge bg-success">Periode 2026–2028</span>
+                </div>
+                <div class="row g-3">
+                    <div class="col-md-4">
+                        <div class="card border shadow-sm rounded-4 text-center p-3 h-100">
+                            <div class="detail-icon mx-auto"><i class="bi bi-person-fill"></i></div>
+                            <h5 class="fw-bold mt-3">Ketua RT</h5>
+                            <p class="text-secondary mb-1">Andes</p><small><i class="bi bi-telephone text-success"></i>
+                                089876574831</small>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="card border shadow-sm rounded-4 text-center p-3 h-100">
+                            <div class="detail-icon mx-auto"><i class="bi bi-person-fill"></i></div>
+                            <h5 class="fw-bold mt-3">Sekretaris RT</h5>
+                            <p class="text-secondary mb-1">Dara</p><small><i class="bi bi-telephone text-success"></i>
+                                085567483927</small>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="card border shadow-sm rounded-4 text-center p-3 h-100">
+                            <div class="detail-icon mx-auto"><i class="bi bi-person-fill"></i></div>
+                            <h5 class="fw-bold mt-3">Bendahara RT</h5>
+                            <p class="text-secondary mb-1">Fimy</p><small><i class="bi bi-telephone text-success"></i>
+                                081234567870</small>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="single-page-view d-none" data-view-title="profil-karang-taruna" id="profil-karang-taruna">
+            <nav aria-label="breadcrumb">
+                <ol class="breadcrumb small">
+                    <li class="breadcrumb-item"><a href="#beranda">Beranda</a></li>
+                    <li class="breadcrumb-item">Profil RT</li>
+                    <li aria-current="page" class="breadcrumb-item active">Karang Taruna</li>
+                </ol>
+            </nav>
+            <section class="detail-hero rounded-4 p-4 p-lg-5 mb-4">
+                <a class="btn btn-outline-success btn-sm rounded-pill mb-3" data-back="true"
+                    href="#profil-detail">Kembali</a>
+                <div class="d-flex align-items-center gap-3">
+                    <div class="detail-icon"><i class="bi bi-people-fill"></i></div>
+                    <div>
+                        <p class="text-success fw-semibold mb-1">Profil RT</p>
+                        <h1 class="detail-title fw-bold text-success mb-1">Karang Taruna</h1>
+                        <p class="text-secondary mb-0">Mengenal organisasi kepemudaan dan kegiatan sosial di lingkungan
+                            RT.</p>
+                    </div>
+                </div>
+            </section>
+            <div class="content-panel shadow-sm">
+                <h4 class="fw-bold text-success">Karang Taruna RT 005 / RW 003</h4>
+                <p class="text-secondary">Karang Taruna menjadi wadah bagi pemuda dan pemudi untuk berpartisipasi dalam
+                    kegiatan sosial, kreativitas, dan pembangunan lingkungan.</p>
+                <div class="row g-3 align-items-center">
+                    <div class="col-md-6"><img alt="Kegiatan pemuda" class="img-fluid rounded-4"
+                            src="images/galeri/kegiatan-sosial.jpg" /></div>
+                    <div class="col-md-6">
+                        <h5 class="fw-bold">Tujuan</h5>
+                        <ul>
+                            <li>Mengembangkan potensi pemuda.</li>
+                            <li>Meningkatkan kepedulian sosial.</li>
+                            <li>Mendukung program kerja RT.</li>
+                        </ul>
+                        <h5 class="fw-bold">Kegiatan Utama</h5>
+                        <ul>
+                            <li>Kegiatan sosial.</li>
+                            <li>Olahraga dan seni.</li>
+                            <li>Edukasi pemuda.</li>
+                            <li>Kegiatan kebersihan lingkungan.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="single-page-view d-none" data-view-title="profil-wilayah" id="profil-wilayah">
+            <nav aria-label="breadcrumb">
+                <ol class="breadcrumb small">
+                    <li class="breadcrumb-item"><a href="#beranda">Beranda</a></li>
+                    <li class="breadcrumb-item">Profil RT</li>
+                    <li aria-current="page" class="breadcrumb-item active">Data Wilayah</li>
+                </ol>
+            </nav>
+            <section class="detail-hero rounded-4 p-4 p-lg-5 mb-4">
+                <a class="btn btn-outline-success btn-sm rounded-pill mb-3" data-back="true"
+                    href="#profil-detail">Kembali</a>
+                <div class="d-flex align-items-center gap-3">
+                    <div class="detail-icon"><i class="bi bi-geo-alt-fill"></i></div>
+                    <div>
+                        <p class="text-success fw-semibold mb-1">Profil RT</p>
+                        <h1 class="detail-title fw-bold text-success mb-1">Data Wilayah</h1>
+                        <p class="text-secondary mb-0">Informasi batas wilayah, fasilitas umum, dan kondisi lingkungan
+                            RT.</p>
+                    </div>
+                </div>
+            </section>
+            <div class="content-panel shadow-sm">
+                <h4 class="fw-bold text-success">Wilayah RT 005 / RW 003</h4>
+                <p class="text-secondary">Bagian ini memuat informasi wilayah administrasi dan fasilitas lingkungan.</p>
+                <div class="row g-3">
+                    <div class="col-md-7">
+                        <div class="map-placeholder rounded-4 text-center"><i class="bi bi-map-fill"></i>
+                            <h5 class="fw-bold mt-3">Peta Wilayah RT</h5>
+                            <p class="mb-0">https://maps.app.goo.gl/tAkGzpgzjwQogJyU9</p><small
+                                class="d-block mt-3"><iframe
+                                    src="https://www.google.com/maps/embed?pb=!1m17!1m12!1m3!1d989.7490067638491!2d109.22221626947551!3d-7.126454668809927!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m2!1m1!2zN8KwMDcnMzUuMiJTIDEwOcKwMTMnMjIuMyJF!5e0!3m2!1sid!2sid!4v1795596007076!5m2!1sid!2sid"
+                                    width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy"
+                                    referrerpolicy="strict-origin-when-cross-origin"></iframe></small>
+                        </div>
+                    </div>
+                    <div class="col-md-5">
+                        <h5 class="fw-bold">Batas Wilayah</h5>
+                        <ul class="list-group mb-3">
+                            <li class="list-group-item">Utara: RT 004 / RW 003</li>
+                            <li class="list-group-item">Selatan: RT 006 / RW 003</li>
+                            <li class="list-group-item">Timur: Jalan Melati</li>
+                            <li class="list-group-item">Barat: Area permukiman</li>
+                        </ul>
+                        <h5 class="fw-bold">Fasilitas Lingkungan</h5>
+                        <ul>
+                            <li>Balai RT</li>
+                            <li>Pos ronda</li>
+                            <li>Taman warga</li>
+                            <li>Tempat sampah</li>
+                        </ul>
+
+                        <!-- Informasi Geografis -->
+                        <h5 class="fw-bold mb-3">
+                            <i class="bi bi-globe-asia-australia text-success me-2"></i>
+                            Informasi Geografis
+                        </h5>
+
+                        <div class="row g-3 mb-4">
+                            <div class="col-6">
+                                <div class="bg-light rounded-3 p-3 h-100">
+                                    <i class="bi bi-map text-success fs-3"></i>
+                                    <small class="d-block text-muted mt-2">Luas Wilayah</small>
+                                    <h5 class="fw-bold mb-0">12,5 Ha</h5>
+                                </div>
+                            </div>
+
+                            <div class="col-6">
+                                <div class="bg-light rounded-3 p-3 h-100">
+                                    <i class="bi bi-grid text-success fs-3"></i>
+                                    <small class="d-block text-muted mt-2">Jumlah Blok</small>
+                                    <h5 class="fw-bold mb-0">4 Blok</h5>
+                                </div>
+                            </div>
+
+                            <div class="col-6">
+                                <div class="bg-light rounded-3 p-3 h-100">
+                                    <i class="bi bi-mountain text-success fs-3"></i>
+                                    <small class="d-block text-muted mt-2">Topografi</small>
+                                    <h5 class="fw-bold mb-0">Dataran Tinggi</h5>
+                                </div>
+                            </div>
+
+                            <div class="col-6">
+                                <div class="bg-light rounded-3 p-3 h-100">
+                                    <i class="bi bi-house text-success fs-3"></i>
+                                    <small class="d-block text-muted mt-2">Penggunaan Lahan</small>
+                                    <h5 class="fw-bold mb-0">Permukiman</h5>
+                                </div>
+                            </div>
+                        </div>
+
+                        <h5 class="fw-bold mb-3">
+                            <i class="bi bi-tree text-success me-2"></i>
+                            Karakteristik Lingkungan
+                        </h5>
+
+                        <div class="card border-0 bg-light rounded-3 mb-3">
+                            <div class="card-body">
+                                <p class="text-muted mb-3">
+                                    Wilayah RT 005 / RW 003 merupakan kawasan
+                                    permukiman yang berada di daerah dataran tinggi.
+                                    Lingkungannya memiliki udara yang relatif sejuk
+                                    dengan akses jalan yang menghubungkan area
+                                    permukiman warga.
+                                </p>
+
+                                <div class="d-flex justify-content-between mb-2">
+                                    <span>Kontur Tanah</span>
+                                    <strong>Berbukit</strong>
+                                </div>
+
+                                <div class="d-flex justify-content-between mb-2">
+                                    <span>Penggunaan Lahan</span>
+                                    <strong>Permukiman</strong>
+                                </div>
+
+                                <div class="d-flex justify-content-between">
+                                    <span>Kondisi Lingkungan</span>
+                                    <strong>Sejuk</strong>
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="single-page-view d-none" data-view-title="info-pengumuman" id="info-pengumuman">
+            <nav aria-label="breadcrumb">
+                <ol class="breadcrumb small">
+                    <li class="breadcrumb-item"><a href="#beranda">Beranda</a></li>
+                    <li class="breadcrumb-item">Informasi</li>
+                    <li aria-current="page" class="breadcrumb-item active">Pengumuman RT</li>
+                </ol>
+            </nav>
+            <section class="detail-hero rounded-4 p-4 p-lg-5 mb-4">
+                <a class="btn btn-outline-success btn-sm rounded-pill mb-3" data-back="true"
+                    href="#informasi">Kembali</a>
+                <div class="d-flex align-items-center gap-3">
+                    <div class="detail-icon"><i class="bi bi-megaphone-fill"></i></div>
+                    <div>
+                        <p class="text-success fw-semibold mb-1">Informasi</p>
+                        <h1 class="detail-title fw-bold text-success mb-1">Pengumuman RT</h1>
+                        <p class="text-secondary mb-0">Informasi resmi dan pemberitahuan untuk seluruh warga RT 005 / RW
+                            003.</p>
+                    </div>
+                </div>
+            </section>
+            <div class="row g-3">
+                <div class="col-12">
+                    <article class="card shadow-sm rounded-4 p-3">
+                        <div class="d-flex gap-3 align-items-start">
+                            <div class="detail-icon flex-shrink-0"><i class="bi bi-megaphone"></i></div>
+                            <div class="flex-grow-1">
+                                <span class="badge text-bg-success">Pengumuman</span>
+                                <h5 class="fw-bold mt-2 mb-1">Kerja Bakti Lingkungan</h5>
+                                <small class="text-secondary">15 November 2026</small>
+                                <p class="text-secondary mt-2 mb-0">Seluruh warga diimbau mengikuti kegiatan kerja bakti
+                                    pada hari Minggu, 16 November 2026. Warga diharapkan membawa peralatan kebersihan
+                                    masing-masing.</p>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+                <div class="col-12">
+                    <a class="text-decoration-none text-dark d-block" data-category="Keuangan"
+                        data-date="10 November 2026"
+                        data-description="Pembayaran iuran lingkungan bulan November dapat dilakukan melalui bendahara RT sesuai jadwal yang telah disepakati."
+                        data-info-detail="true" data-title="Pembayaran Iuran Lingkungan" href="#info-detail">
+                        <article class="card shadow-sm rounded-4 p-3">
+                            <div class="d-flex gap-3 align-items-start">
+                                <div class="detail-icon flex-shrink-0"><i class="bi bi-cash-stack"></i></div>
+                                <div class="flex-grow-1">
+                                    <span class="badge text-bg-success">Keuangan</span>
+                                    <h5 class="fw-bold mt-2 mb-1">Pembayaran Iuran Lingkungan</h5>
+                                    <small class="text-secondary">10 November 2026</small>
+                                    <p class="text-secondary mt-2 mb-0">Pembayaran iuran lingkungan bulan November dapat
+                                        dilakukan melalui bendahara RT sesuai jadwal yang telah disepakati.</p>
+                                </div>
+                            </div>
+                        </article>
+                    </a>
+                </div>
+                <div class="col-12">
+                    <a class="text-decoration-none text-dark d-block" data-category="Lingkungan"
+                        data-date="08 November 2026"
+                        data-description="Mari menjaga kebersihan area rumah dan fasilitas umum agar lingkungan tetap sehat dan nyaman."
+                        data-info-detail="true" data-title="Pemberitahuan Kebersihan Lingkungan" href="#info-detail">
+                        <article class="card shadow-sm rounded-4 p-3">
+                            <div class="d-flex gap-3 align-items-start">
+                                <div class="detail-icon flex-shrink-0"><i class="bi bi-tree"></i></div>
+                                <div class="flex-grow-1">
+                                    <span class="badge text-bg-success">Lingkungan</span>
+                                    <h5 class="fw-bold mt-2 mb-1">Pemberitahuan Kebersihan Lingkungan</h5>
+                                    <small class="text-secondary">08 November 2026</small>
+                                    <p class="text-secondary mt-2 mb-0">Mari menjaga kebersihan area rumah dan fasilitas
+                                        umum agar lingkungan tetap sehat dan nyaman.</p>
+                                </div>
+                            </div>
+                        </article>
+                    </a>
+                </div>
+            </div>
+        </section>
+        <section class="single-page-view d-none" data-view-title="info-kegiatan" id="info-kegiatan">
+            <nav aria-label="breadcrumb">
+                <ol class="breadcrumb small">
+                    <li class="breadcrumb-item"><a href="#beranda">Beranda</a></li>
+                    <li class="breadcrumb-item">Informasi</li>
+                    <li aria-current="page" class="breadcrumb-item active">Jadwal Kegiatan</li>
+                </ol>
+            </nav>
+            <section class="detail-hero rounded-4 p-4 p-lg-5 mb-4">
+                <a class="btn btn-outline-success btn-sm rounded-pill mb-3" data-back="true"
+                    href="#informasi">Kembali</a>
+                <div class="d-flex align-items-center gap-3">
+                    <div class="detail-icon"><i class="bi bi-calendar-event-fill"></i></div>
+                    <div>
+                        <p class="text-success fw-semibold mb-1">Informasi</p>
+                        <h1 class="detail-title fw-bold text-success mb-1">Jadwal Kegiatan</h1>
+                        <p class="text-secondary mb-0">Jadwal kegiatan dan agenda warga yang diselenggarakan di
+                            lingkungan RT.</p>
+                    </div>
+                </div>
+            </section>
+            <div class="row g-3">
+                <div class="col-12">
+                    <a class="text-decoration-none text-dark d-block" href="#info-kerja-bakti">
+                        <article class="card shadow-sm rounded-4 p-3">
+                            <div class="d-flex gap-3 align-items-start">
+                                <div class="detail-icon flex-shrink-0"><i class="bi bi-people"></i></div>
+                                <div class="flex-grow-1">
+                                    <span class="badge text-bg-success">Kegiatan Warga</span>
+                                    <h5 class="fw-bold mt-2 mb-1">Kerja Bakti Lingkungan</h5>
+                                    <small class="text-secondary">Minggu, 16 November 2026 • 07.00 WIB</small>
+                                    <p class="text-secondary mt-2 mb-0">Titik kumpul di pos RT. Kegiatan meliputi
+                                        pembersihan selokan, jalan lingkungan, dan fasilitas umum.</p>
+                                </div>
+                            </div>
+                        </article>
+                    </a>
+                </div>
+                <div class="col-12">
+                    <a class="text-decoration-none text-dark d-block" data-category="Kesehatan"
+                        data-date="Selasa, 18 November 2026 • 08.00 WIB"
+                        data-description="Pelayanan kesehatan rutin untuk balita dan lansia di lokasi kegiatan RT."
+                        data-info-detail="true" data-title="Posyandu Balita &amp; Lansia" href="#info-detail">
+                        <article class="card shadow-sm rounded-4 p-3">
+                            <div class="d-flex gap-3 align-items-start">
+                                <div class="detail-icon flex-shrink-0"><i class="bi bi-heart-pulse"></i></div>
+                                <div class="flex-grow-1">
+                                    <span class="badge text-bg-success">Kesehatan</span>
+                                    <h5 class="fw-bold mt-2 mb-1">Posyandu Balita &amp; Lansia</h5>
+                                    <small class="text-secondary">Selasa, 18 November 2026 • 08.00 WIB</small>
+                                    <p class="text-secondary mt-2 mb-0">Pelayanan kesehatan rutin untuk balita dan
+                                        lansia di lokasi kegiatan RT.</p>
+                                </div>
+                            </div>
+                        </article>
+                    </a>
+                </div>
+                <div class="col-12">
+                    <a class="text-decoration-none text-dark d-block" data-category="Pertemuan"
+                        data-date="Sabtu, 22 November 2026 • 19.30 WIB"
+                        data-description="Pembahasan evaluasi kegiatan, laporan kas, dan rencana program lingkungan."
+                        data-info-detail="true" data-title="Rapat Warga Bulanan" href="#info-detail">
+                        <article class="card shadow-sm rounded-4 p-3">
+                            <div class="d-flex gap-3 align-items-start">
+                                <div class="detail-icon flex-shrink-0"><i class="bi bi-people-fill"></i></div>
+                                <div class="flex-grow-1">
+                                    <span class="badge text-bg-success">Pertemuan</span>
+                                    <h5 class="fw-bold mt-2 mb-1">Rapat Warga Bulanan</h5>
+                                    <small class="text-secondary">Sabtu, 22 November 2026 • 19.30 WIB</small>
+                                    <p class="text-secondary mt-2 mb-0">Pembahasan evaluasi kegiatan, laporan kas, dan
+                                        rencana program lingkungan.</p>
+                                </div>
+                            </div>
+                        </article>
+                    </a>
+                </div>
+            </div>
+        </section>
+        <section class="single-page-view d-none" data-view-title="info-harian" id="info-harian">
+            <nav aria-label="breadcrumb">
+                <ol class="breadcrumb small">
+                    <li class="breadcrumb-item"><a href="#beranda">Beranda</a></li>
+                    <li class="breadcrumb-item">Informasi</li>
+                    <li aria-current="page" class="breadcrumb-item active">Informasi Harian</li>
+                </ol>
+            </nav>
+            <section class="detail-hero rounded-4 p-4 p-lg-5 mb-4">
+                <a class="btn btn-outline-success btn-sm rounded-pill mb-3" data-back="true"
+                    href="#informasi">Kembali</a>
+                <div class="d-flex align-items-center gap-3">
+                    <div class="detail-icon"><i class="bi bi-newspaper"></i></div>
+                    <div>
+                        <p class="text-success fw-semibold mb-1">Informasi</p>
+                        <h1 class="detail-title fw-bold text-success mb-1">Informasi Harian</h1>
+                        <p class="text-secondary mb-0">Informasi singkat terkait aktivitas dan kondisi lingkungan
+                            sehari-hari.</p>
+                    </div>
+                </div>
+            </section>
+            <div class="row g-3">
+                <div class="col-12">
+                    <a class="text-decoration-none text-dark d-block" data-category="Lingkungan"
+                        data-date="16 November 2026"
+                        data-description="Pengangkutan sampah lingkungan dijadwalkan pada pagi hari. Warga diminta menempatkan sampah pada tempat yang telah ditentukan."
+                        data-info-detail="true" data-title="Jadwal Pengangkutan Sampah" href="#info-detail">
+                        <article class="card shadow-sm rounded-4 p-3">
+                            <div class="d-flex gap-3 align-items-start">
+                                <div class="detail-icon flex-shrink-0"><i class="bi bi-trash"></i></div>
+                                <div class="flex-grow-1">
+                                    <span class="badge text-bg-success">Lingkungan</span>
+                                    <h5 class="fw-bold mt-2 mb-1">Jadwal Pengangkutan Sampah</h5>
+                                    <small class="text-secondary">16 November 2026</small>
+                                    <p class="text-secondary mt-2 mb-0">Pengangkutan sampah lingkungan dijadwalkan pada
+                                        pagi hari. Warga diminta menempatkan sampah pada tempat yang telah ditentukan.
+                                    </p>
+                                </div>
+                            </div>
+                        </article>
+                    </a>
+                </div>
+                <div class="col-12">
+                    <a class="text-decoration-none text-dark d-block" data-category="Fasilitas"
+                        data-date="14 November 2026"
+                        data-description="Pengurus melakukan pengecekan lampu jalan dan fasilitas umum di sekitar lingkungan RT."
+                        data-info-detail="true" data-title="Pemeliharaan Fasilitas Umum" href="#info-detail">
+                        <article class="card shadow-sm rounded-4 p-3">
+                            <div class="d-flex gap-3 align-items-start">
+                                <div class="detail-icon flex-shrink-0"><i class="bi bi-tools"></i></div>
+                                <div class="flex-grow-1">
+                                    <span class="badge text-bg-success">Fasilitas</span>
+                                    <h5 class="fw-bold mt-2 mb-1">Pemeliharaan Fasilitas Umum</h5>
+                                    <small class="text-secondary">14 November 2026</small>
+                                    <p class="text-secondary mt-2 mb-0">Pengurus melakukan pengecekan lampu jalan dan
+                                        fasilitas umum di sekitar lingkungan RT.</p>
+                                </div>
+                            </div>
+                        </article>
+                    </a>
+                </div>
+                <div class="col-12">
+                    <a class="text-decoration-none text-dark d-block" data-category="Keamanan"
+                        data-date="12 November 2026"
+                        data-description="Warga diimbau menjaga komunikasi dan melaporkan kondisi yang memerlukan perhatian pengurus."
+                        data-info-detail="true" data-title="Pos Keamanan Lingkungan" href="#info-detail">
+                        <article class="card shadow-sm rounded-4 p-3">
+                            <div class="d-flex gap-3 align-items-start">
+                                <div class="detail-icon flex-shrink-0"><i class="bi bi-shield-check"></i></div>
+                                <div class="flex-grow-1">
+                                    <span class="badge text-bg-success">Keamanan</span>
+                                    <h5 class="fw-bold mt-2 mb-1">Pos Keamanan Lingkungan</h5>
+                                    <small class="text-secondary">12 November 2026</small>
+                                    <p class="text-secondary mt-2 mb-0">Warga diimbau menjaga komunikasi dan melaporkan
+                                        kondisi yang memerlukan perhatian pengurus.</p>
+                                </div>
+                            </div>
+                        </article>
+                    </a>
+                </div>
+            </div>
+        </section>
+        <section class="single-page-view d-none" data-view-title="info-artikel" id="info-artikel">
+            <nav aria-label="breadcrumb">
+                <ol class="breadcrumb small">
+                    <li class="breadcrumb-item"><a href="#beranda">Beranda</a></li>
+                    <li class="breadcrumb-item">Informasi</li>
+                    <li aria-current="page" class="breadcrumb-item active">Artikel dan Edukasi</li>
+                </ol>
+            </nav>
+            <section class="detail-hero rounded-4 p-4 p-lg-5 mb-4">
+                <a class="btn btn-outline-success btn-sm rounded-pill mb-3" data-back="true"
+                    href="#informasi">Kembali</a>
+                <div class="d-flex align-items-center gap-3">
+                    <div class="detail-icon"><i class="bi bi-book-half"></i></div>
+                    <div>
+                        <p class="text-success fw-semibold mb-1">Informasi</p>
+                        <h1 class="detail-title fw-bold text-success mb-1">Artikel dan Edukasi</h1>
+                        <p class="text-secondary mb-0">Artikel dan edukasi untuk mendukung lingkungan yang sehat, aman,
+                            dan harmonis.</p>
+                    </div>
+                </div>
+            </section>
+            <div class="row g-3">
+                <div class="col-12">
+                    <a class="text-decoration-none text-dark d-block" data-category="Lingkungan"
+                        data-date="08 November 2026"
+                        data-description="Pisahkan sampah organik dan anorganik, gunakan kembali barang yang masih layak, serta jaga kebersihan tempat pembuangan."
+                        data-info-detail="true" data-title="Edukasi Pengelolaan Sampah Rumah Tangga"
+                        href="#info-detail">
+                        <article class="card shadow-sm rounded-4 p-3">
+                            <div class="d-flex gap-3 align-items-start">
+                                <div class="detail-icon flex-shrink-0"><i class="bi bi-recycle"></i></div>
+                                <div class="flex-grow-1">
+                                    <span class="badge text-bg-success">Lingkungan</span>
+                                    <h5 class="fw-bold mt-2 mb-1">Edukasi Pengelolaan Sampah Rumah Tangga</h5>
+                                    <small class="text-secondary">08 November 2026</small>
+                                    <p class="text-secondary mt-2 mb-0">Pisahkan sampah organik dan anorganik, gunakan
+                                        kembali barang yang masih layak, serta jaga kebersihan tempat pembuangan.</p>
+                                </div>
+                            </div>
+                        </article>
+                    </a>
+                </div>
+                <div class="col-12">
+                    <a class="text-decoration-none text-dark d-block" data-category="Keamanan"
+                        data-date="01 November 2026"
+                        data-description="Kenali lingkungan sekitar, jaga komunikasi antarwarga, dan segera sampaikan informasi kepada pengurus jika menemukan kondisi mencurigakan."
+                        data-info-detail="true" data-title="Tips Menjaga Keamanan Lingkungan" href="#info-detail">
+                        <article class="card shadow-sm rounded-4 p-3">
+                            <div class="d-flex gap-3 align-items-start">
+                                <div class="detail-icon flex-shrink-0"><i class="bi bi-shield-check"></i></div>
+                                <div class="flex-grow-1">
+                                    <span class="badge text-bg-success">Keamanan</span>
+                                    <h5 class="fw-bold mt-2 mb-1">Tips Menjaga Keamanan Lingkungan</h5>
+                                    <small class="text-secondary">01 November 2026</small>
+                                    <p class="text-secondary mt-2 mb-0">Kenali lingkungan sekitar, jaga komunikasi
+                                        antarwarga, dan segera sampaikan informasi kepada pengurus jika menemukan
+                                        kondisi mencurigakan.</p>
+                                </div>
+                            </div>
+                        </article>
+                    </a>
+                </div>
+                <div class="col-12">
+                    <a class="text-decoration-none text-dark d-block" data-category="Sosial" data-date="29 Oktober 2026"
+                        data-description="Gotong royong membantu menjaga kebersihan sekaligus mempererat hubungan dan kepedulian antarwarga."
+                        data-info-detail="true" data-title="Pentingnya Gotong Royong" href="#info-detail">
+                        <article class="card shadow-sm rounded-4 p-3">
+                            <div class="d-flex gap-3 align-items-start">
+                                <div class="detail-icon flex-shrink-0"><i class="bi bi-people"></i></div>
+                                <div class="flex-grow-1">
+                                    <span class="badge text-bg-success">Sosial</span>
+                                    <h5 class="fw-bold mt-2 mb-1">Pentingnya Gotong Royong</h5>
+                                    <small class="text-secondary">29 Oktober 2026</small>
+                                    <p class="text-secondary mt-2 mb-0">Gotong royong membantu menjaga kebersihan
+                                        sekaligus mempererat hubungan dan kepedulian antarwarga.</p>
+                                </div>
+                            </div>
+                        </article>
+                    </a>
+                </div>
+            </div>
+        </section>
+        <section class="single-page-view d-none" data-view-title="layanan-wajib-lapor" id="layanan-wajib-lapor">
+            <nav aria-label="breadcrumb">
+                <ol class="breadcrumb small">
+                    <li class="breadcrumb-item"><a href="#beranda">Beranda</a></li>
+                    <li class="breadcrumb-item">Layanan Warga</li>
+                    <li aria-current="page" class="breadcrumb-item active">Wajib Lapor</li>
+                </ol>
+            </nav>
+            <section class="detail-hero rounded-4 p-4 p-lg-5 mb-4">
+                <a class="btn btn-outline-success btn-sm rounded-pill mb-3" data-back="true" href="#layanan">Kembali</a>
+                <div class="d-flex align-items-center gap-3">
+                    <div class="detail-icon"><i class="bi bi-clipboard-check"></i></div>
+                    <div>
+                        <p class="text-success fw-semibold mb-1">Layanan Warga</p>
+                        <h1 class="detail-title fw-bold text-success mb-1">Wajib Lapor</h1>
+                        <p class="text-secondary mb-0">Pelaporan tamu, pendatang, dan aktivitas warga di lingkungan RT.
+                        </p>
+                    </div>
+                </div>
+            </section>
+            <div class="content-panel shadow-sm">
+                <h4 class="fw-bold text-success">Formulir Wajib Lapor</h4>
+                <p class="text-secondary">Gunakan formulir ini untuk melaporkan tamu, pendatang, atau aktivitas yang
+                    memerlukan pencatatan oleh pengurus RT.</p>
+                <div class="alert alert-success"><strong>Ketentuan:</strong>
+                    <ul class="mb-0 mt-2">
+                        <li>Isi data dengan benar.</li>
+                        <li>Laporan akan diteruskan kepada pengurus RT.</li>
+                        <li>Jangan mengirimkan data yang tidak berkaitan dengan laporan.</li>
+                    </ul>
+                </div>
+                <form data-demo-form="">
+                    <div class="row g-3">
+                        <div class="col-md-6"><label class="form-label">Nama Pelapor *</label><input
+                                class="form-control" placeholder="Nama lengkap" required="" /></div>
+                        <div class="col-md-6"><label class="form-label">NIK *</label><input class="form-control"
+                                inputmode="numeric" placeholder="Masukkan NIK" required="" /></div>
+                        <div class="col-md-6"><label class="form-label">Alamat *</label><input class="form-control"
+                                placeholder="Alamat di lingkungan RT" required="" /></div>
+                        <div class="col-md-6"><label class="form-label">Jenis Laporan *</label><select
+                                class="form-select" required="">
+                                <option value="">Pilih jenis laporan</option>
+                                <option>Tamu menginap</option>
+                                <option>Pendatang baru</option>
+                                <option>Aktivitas warga</option>
+                                <option>Lainnya</option>
+                            </select></div>
+                        <div class="col-md-6"><label class="form-label">Tanggal Laporan *</label><input
+                                class="form-control" required="" type="date" /></div>
+                        <div class="col-12"><label class="form-label">Keterangan / Detail *</label><textarea
+                                class="form-control" placeholder="Jelaskan informasi yang ingin dilaporkan" required=""
+                                rows="4"></textarea></div>
+                    </div>
+                    <div class="form-notification d-none"></div>
+                    <button class="btn btn-success mt-3" type="submit"><i class="bi bi-send"></i> Kirim Laporan</button>
+                </form>
+            </div>
+        </section>
+        <section class="single-page-view d-none" data-view-title="layanan-kas" id="layanan-kas">
+            <nav aria-label="breadcrumb">
+                <ol class="breadcrumb small">
+                    <li class="breadcrumb-item"><a href="#beranda">Beranda</a></li>
+                    <li class="breadcrumb-item">Layanan Warga</li>
+                    <li aria-current="page" class="breadcrumb-item active">Transparansi Kas Warga</li>
+                </ol>
+            </nav>
+            <section class="detail-hero rounded-4 p-4 p-lg-5 mb-4">
+                <a class="btn btn-outline-success btn-sm rounded-pill mb-3" data-back="true" href="#layanan">Kembali</a>
+                <div class="d-flex align-items-center gap-3">
+                    <div class="detail-icon"><i class="bi bi-cash-stack"></i></div>
+                    <div>
+                        <p class="text-success fw-semibold mb-1">Layanan Warga</p>
+                        <h1 class="detail-title fw-bold text-success mb-1">Transparansi Kas Warga</h1>
+                        <p class="text-secondary mb-0">Laporan kas bulanan yang dapat dilihat oleh seluruh warga.</p>
+                    </div>
+                </div>
+            </section>
+            <div class="content-panel shadow-sm">
+                <div class="d-flex flex-wrap justify-content-between align-items-center gap-2 mb-3">
+                    <div>
+                        <h4 class="fw-bold text-success mb-1">Transparansi Kas RT</h4>
+                        <p class="text-secondary mb-0">Ringkasan pemasukan dan pengeluaran kas warga.</p>
+                    </div>
+                    <div><label class="form-label mb-1" for="bulanKas">Pilih Bulan</label><select class="form-select"
+                            id="bulanKas">
+                            <option>November 2026</option>
+                            <option>Oktober 2026</option>
+                            <option>September 2026</option>
+                        </select></div>
+                </div>
+                <div class="row g-3 mb-4">
+                    <div class="col-md-4">
+                        <div class="rounded-4 p-3 bg-success-subtle"><small>Total Pemasukan</small>
+                            <h3 class="fw-bold text-success">Rp 4.500.000</h3>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="rounded-4 p-3 bg-danger-subtle"><small>Total Pengeluaran</small>
+                            <h3 class="fw-bold text-danger">Rp 2.150.000</h3>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="rounded-4 p-3 bg-light"><small>Saldo Kas</small>
+                            <h3 class="fw-bold text-success">Rp 2.350.000</h3>
+                        </div>
+                    </div>
+                </div>
+                <h5 class="fw-bold">Riwayat Transaksi</h5>
+                <div class="table-responsive">
+                    <table class="table table-hover align-middle">
+                        <thead class="table-success">
+                            <tr>
+                                <th>No</th>
+                                <th>Tanggal</th>
+                                <th>Keterangan</th>
+                                <th>Jenis</th>
+                                <th class="text-end">Nominal</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>1</td>
+                                <td>05 Nov 2026</td>
+                                <td>Iuran Bulanan Warga</td>
+                                <td><span class="badge bg-success">Pemasukan</span></td>
+                                <td class="text-end">Rp 4.500.000</td>
+                            </tr>
+                            <tr>
+                                <td>2</td>
+                                <td>10 Nov 2026</td>
+                                <td>Kebersihan Lingkungan</td>
+                                <td><span class="badge bg-danger">Pengeluaran</span></td>
+                                <td class="text-end">Rp 1.500.000</td>
+                            </tr>
+                            <tr>
+                                <td>3</td>
+                                <td>12 Nov 2026</td>
+                                <td>Kegiatan Sosial</td>
+                                <td><span class="badge bg-danger">Pengeluaran</span></td>
+                                <td class="text-end">Rp 650.000</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+        <section class="single-page-view d-none" data-view-title="layanan-ambulans" id="layanan-ambulans">
+            <nav aria-label="breadcrumb">
+                <ol class="breadcrumb small">
+                    <li class="breadcrumb-item"><a href="#beranda">Beranda</a></li>
+                    <li class="breadcrumb-item">Layanan Warga</li>
+                    <li aria-current="page" class="breadcrumb-item active">Permohonan Ambulans</li>
+                </ol>
+            </nav>
+            <section class="detail-hero rounded-4 p-4 p-lg-5 mb-4">
+                <a class="btn btn-outline-success btn-sm rounded-pill mb-3" data-back="true" href="#layanan">Kembali</a>
+                <div class="d-flex align-items-center gap-3">
+                    <div class="detail-icon"><svg aria-label="Logo ambulans"
+                            class="ambulance-illustration ambulance-logo" role="img" viewbox="0 0 64 48"
+                            xmlns="http://www.w3.org/2000/svg">
+                            <path
+                                d="M5 8.5A4.5 4.5 0 0 1 9.5 4h28A4.5 4.5 0 0 1 42 8.5V13h8.2a5 5 0 0 1 3.9 1.9l5.8 7.3c.7.9 1.1 2 1.1 3.1v9.2a3.5 3.5 0 0 1-3.5 3.5H7.5A3.5 3.5 0 0 1 4 34.5v-22A4 4 0 0 1 5 8.5Z"
+                                fill="#fff" stroke="#21864b" stroke-linejoin="round" stroke-width="3"></path>
+                            <path d="M42 16h7.1c.6 0 1.2.3 1.6.8l5.1 6.4H42V16Z" fill="#e8f5ec" stroke="#21864b"
+                                stroke-linejoin="round" stroke-width="2.2"></path>
+                            <path d="M22 11v17M13.5 19.5h17" stroke="#dc3545" stroke-linecap="round" stroke-width="5.5">
+                            </path>
+                            <circle cx="16" cy="36" fill="#344054" r="5.2" stroke="#fff" stroke-width="2"></circle>
+                            <circle cx="49" cy="36" fill="#344054" r="5.2" stroke="#fff" stroke-width="2"></circle>
+                        </svg></div>
+                    <div>
+                        <p class="text-success fw-semibold mb-1">Layanan Warga</p>
+                        <h1 class="detail-title fw-bold text-success mb-1">Permohonan Ambulans</h1>
+                        <p class="text-secondary mb-0">Ajukan bantuan layanan ambulans bagi warga RT 005 / RW 003.</p>
+                    </div>
+                </div>
+            </section>
+            <div class="content-panel shadow-sm">
+                <h4 class="fw-bold text-success">Layanan Ambulans Gratis</h4>
+                <p class="text-secondary">Layanan bantuan transportasi ambulans bagi warga RT 005 / RW 003 sesuai
+                    ketersediaan armada dan ketentuan pengurus.</p>
+                <div class="alert alert-success"><strong>Ketentuan layanan</strong>
+                    <ul class="mb-0 mt-2">
+                        <li>Diprioritaskan untuk kebutuhan darurat dan kondisi medis.</li>
+                        <li>Pengajuan akan dikonfirmasi oleh petugas/pengurus.</li>
+                        <li>Untuk kondisi gawat darurat, hubungi layanan darurat resmi terlebih dahulu.</li>
+                    </ul>
+                </div>
+                <form data-demo-form="">
+                    <div class="row g-3">
+                        <div class="col-md-6"><label class="form-label">Nama Pemohon *</label><input
+                                class="form-control" placeholder="Nama lengkap" required="" /></div>
+                        <div class="col-md-6"><label class="form-label">Nomor WhatsApp *</label><input
+                                class="form-control" placeholder="08xxxxxxxxxx" required="" type="tel" /></div>
+                        <div class="col-md-6"><label class="form-label">Alamat Penjemputan *</label><input
+                                class="form-control" placeholder="Alamat lengkap" required="" /></div>
+                        <div class="col-md-6"><label class="form-label">Tujuan / Rumah Sakit *</label><input
+                                class="form-control" placeholder="Nama rumah sakit atau tujuan" required="" /></div>
+                        <div class="col-md-6"><label class="form-label">Tanggal *</label><input class="form-control"
+                                required="" type="date" /></div>
+                        <div class="col-md-6"><label class="form-label">Waktu *</label><input class="form-control"
+                                required="" type="time" /></div>
+                        <div class="col-12"><label class="form-label">Alasan / Keperluan *</label><textarea
+                                class="form-control" placeholder="Jelaskan kebutuhan ambulans" required=""
+                                rows="3"></textarea></div>
+                    </div>
+                    <div class="form-notification d-none"></div>
+                    <button class="btn btn-success mt-3" type="submit"><svg aria-label="Logo ambulans"
+                            class="ambulance-illustration ambulance-logo" role="img" viewbox="0 0 64 48"
+                            xmlns="http://www.w3.org/2000/svg">
+                            <path
+                                d="M5 8.5A4.5 4.5 0 0 1 9.5 4h28A4.5 4.5 0 0 1 42 8.5V13h8.2a5 5 0 0 1 3.9 1.9l5.8 7.3c.7.9 1.1 2 1.1 3.1v9.2a3.5 3.5 0 0 1-3.5 3.5H7.5A3.5 3.5 0 0 1 4 34.5v-22A4 4 0 0 1 5 8.5Z"
+                                fill="#fff" stroke="#21864b" stroke-linejoin="round" stroke-width="3"></path>
+                            <path d="M42 16h7.1c.6 0 1.2.3 1.6.8l5.1 6.4H42V16Z" fill="#e8f5ec" stroke="#21864b"
+                                stroke-linejoin="round" stroke-width="2.2"></path>
+                            <path d="M22 11v17M13.5 19.5h17" stroke="#dc3545" stroke-linecap="round" stroke-width="5.5">
+                            </path>
+                            <circle cx="16" cy="36" fill="#344054" r="5.2" stroke="#fff" stroke-width="2"></circle>
+                            <circle cx="49" cy="36" fill="#344054" r="5.2" stroke="#fff" stroke-width="2"></circle>
+                        </svg> Ajukan Ambulans</button>
+                </form>
+            </div>
+        </section>
+        <section class="single-page-view d-none" data-view-title="layanan-pengaduan" id="layanan-pengaduan">
+            <nav aria-label="breadcrumb">
+                <ol class="breadcrumb small">
+                    <li class="breadcrumb-item"><a href="#beranda">Beranda</a></li>
+                    <li class="breadcrumb-item">Layanan Warga</li>
+                    <li aria-current="page" class="breadcrumb-item active">Pengaduan Warga</li>
+                </ol>
+            </nav>
+            <section class="detail-hero rounded-4 p-4 p-lg-5 mb-4">
+                <a class="btn btn-outline-success btn-sm rounded-pill mb-3" data-back="true" href="#layanan">Kembali</a>
+                <div class="d-flex align-items-center gap-3">
+                    <div class="detail-icon"><i class="bi bi-chat-square-text"></i></div>
+                    <div>
+                        <p class="text-success fw-semibold mb-1">Layanan Warga</p>
+                        <h1 class="detail-title fw-bold text-success mb-1">Pengaduan Warga</h1>
+                        <p class="text-secondary mb-0">Sampaikan pengaduan dan aspirasi untuk perbaikan lingkungan
+                            bersama.</p>
+                    </div>
+                </div>
+            </section>
+            <div class="content-panel shadow-sm">
+                <h4 class="fw-bold text-success">Formulir Pengaduan Warga</h4>
+                <p class="text-secondary">Sampaikan saran, kritik, keluhan, atau laporan mengenai kondisi lingkungan
+                    kepada pengurus RT.</p>
+                <div class="alert alert-success">Tuliskan laporan secara jelas dan sertakan lokasi agar pengurus lebih
+                    mudah menindaklanjuti.</div>
+                <form data-demo-form="">
+                    <div class="row g-3">
+                        <div class="col-md-6"><label class="form-label">Nama Pelapor *</label><input
+                                class="form-control" placeholder="Nama lengkap" required="" /></div>
+                        <div class="col-md-6"><label class="form-label">Nomor WhatsApp *</label><input
+                                class="form-control" placeholder="08xxxxxxxxxx" required="" type="tel" /></div>
+                        <div class="col-md-6"><label class="form-label">Kategori *</label><select class="form-select"
+                                required="">
+                                <option value="">Pilih kategori</option>
+                                <option>Kebersihan</option>
+                                <option>Keamanan</option>
+                                <option>Fasilitas umum</option>
+                                <option>Sosial</option>
+                                <option>Lainnya</option>
+                            </select></div>
+                        <div class="col-md-6"><label class="form-label">Lokasi Kejadian *</label><input
+                                class="form-control" placeholder="Lokasi kejadian" required="" /></div>
+                        <div class="col-12"><label class="form-label">Detail Pengaduan *</label><textarea
+                                class="form-control" placeholder="Tuliskan keluhan atau laporan secara lengkap"
+                                required="" rows="4"></textarea></div>
+                        <div class="col-12"><label class="form-label">Lampiran Foto (opsional)</label><input
+                                accept="image/*" class="form-control" type="file" /></div>
+                    </div>
+                    <div class="form-notification d-none"></div>
+                    <button class="btn btn-success mt-3" type="submit"><i class="bi bi-send"></i> Kirim
+                        Pengaduan</button>
+                </form>
+            </div>
+        </section>
+        <section class="single-page-view d-none container py-5" id="dashboard-admin">
+            <div class="d-flex flex-wrap justify-content-between align-items-center gap-3 mb-4">
+                <div>
+                    <p class="text-success fw-semibold mb-1">Area Pengurus</p>
+                    <h1 class="fw-bold text-success mb-1">Dashboard Admin</h1>
+                    <p class="text-secondary mb-0">Ringkasan pengelolaan informasi dan pelayanan warga.</p>
+                </div>
+                <button class="btn btn-outline-danger rounded-pill" id="btnLogout" type="button">
+                    <i class="bi bi-box-arrow-right"></i> Keluar
+                </button>
+            </div>
+
+            <div class="row g-3 mb-4">
+                <div class="col-6 col-lg-3">
+                    <div class="card border-0 shadow-sm rounded-4 p-3 h-100">
+                        <i class="bi bi-people-fill fs-3 text-success"></i>
+                        <small class="text-secondary mt-2">Jumlah Warga</small>
+                        <h3 class="fw-bold mb-0">248</h3>
+                    </div>
+                </div>
+                <div class="col-6 col-lg-3">
+                    <div class="card border-0 shadow-sm rounded-4 p-3 h-100">
+                        <i class="bi bi-house-fill fs-3 text-success"></i>
+                        <small class="text-secondary mt-2">Jumlah KK</small>
+                        <h3 class="fw-bold mb-0">72</h3>
+                    </div>
+                </div>
+                <div class="col-6 col-lg-3">
+                    <div class="card border-0 shadow-sm rounded-4 p-3 h-100">
+                        <i class="bi bi-clipboard-check fs-3 text-success"></i>
+                        <small class="text-secondary mt-2">Pengajuan Wajib Lapor</small>
+                        <h3 class="fw-bold mb-0">3</h3>
+                    </div>
+                </div>
+                <div class="col-6 col-lg-3">
+                    <div class="card border-0 shadow-sm rounded-4 p-3 h-100">
+                        <i class="bi bi-chat-dots fs-3 text-success"></i>
+                        <small class="text-secondary mt-2">Pengaduan Baru</small>
+                        <h3 class="fw-bold mb-0">2</h3>
+                    </div>
+                </div>
+            </div>
+            <div class="row g-4">
+                <div class="col-lg-6">
+                    <div class="card border-0 shadow-sm rounded-4 h-100">
+                        <div class="card-body">
+                            <h5 class="fw-bold text-success"><i class="bi bi-gear-fill"></i> Menu Pengelolaan</h5>
+                            <div class="list-group list-group-flush">
+                                <div class="list-group-item px-0"><i class="bi bi-people text-success me-2"></i> Data
+                                    Warga</div>
+                                <div class="list-group-item px-0"><i class="bi bi-cash-stack text-success me-2"></i>
+                                    Pengelolaan Kas RT</div>
+                                <div class="list-group-item px-0"><i class="bi bi-megaphone text-success me-2"></i>
+                                    Pengumuman</div>
+                                <div class="list-group-item px-0"><i class="bi bi-calendar-event text-success me-2"></i>
+                                    Jadwal Kegiatan</div>
+                                <div class="list-group-item px-0"><i
+                                        class="bi bi-clipboard-check text-success me-2"></i> Pengajuan Wajib Lapor</div>
+                                <div class="list-group-item px-0"><svg aria-label="Logo ambulans"
+                                        class="ambulance-illustration ambulance-logo" role="img" viewbox="0 0 64 48"
+                                        xmlns="http://www.w3.org/2000/svg">
+                                        <path
+                                            d="M5 8.5A4.5 4.5 0 0 1 9.5 4h28A4.5 4.5 0 0 1 42 8.5V13h8.2a5 5 0 0 1 3.9 1.9l5.8 7.3c.7.9 1.1 2 1.1 3.1v9.2a3.5 3.5 0 0 1-3.5 3.5H7.5A3.5 3.5 0 0 1 4 34.5v-22A4 4 0 0 1 5 8.5Z"
+                                            fill="#fff" stroke="#21864b" stroke-linejoin="round" stroke-width="3">
+                                        </path>
+                                        <path d="M42 16h7.1c.6 0 1.2.3 1.6.8l5.1 6.4H42V16Z" fill="#e8f5ec"
+                                            stroke="#21864b" stroke-linejoin="round" stroke-width="2.2"></path>
+                                        <path d="M22 11v17M13.5 19.5h17" stroke="#dc3545" stroke-linecap="round"
+                                            stroke-width="5.5"></path>
+                                        <circle cx="16" cy="36" fill="#344054" r="5.2" stroke="#fff" stroke-width="2">
+                                        </circle>
+                                        <circle cx="49" cy="36" fill="#344054" r="5.2" stroke="#fff" stroke-width="2">
+                                        </circle>
+                                    </svg> Permohonan Ambulans</div>
+                                <div class="list-group-item px-0"><i class="bi bi-chat-dots text-success me-2"></i>
+                                    Pengaduan Warga</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <div class="card border-0 shadow-sm rounded-4 h-100">
+                        <div class="card-body">
+                            <h5 class="fw-bold text-success">Pengajuan Terbaru</h5>
+                            <div class="table-responsive">
+                                <table class="table align-middle">
+                                    <thead>
+                                        <tr>
+                                            <th>Jenis</th>
+                                            <th>Nama</th>
+                                            <th>Status</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody>
+                                        <tr>
+                                            <td>Wajib Lapor</td>
+                                            <td>Udjang sudjatmoko</td>
+                                            <td><span class="badge bg-warning text-dark">Menunggu</span></td>
+                                        </tr>
+                                        <tr>
+                                            <td>Ambulans</td>
+                                            <td>Tatang suratang</td>
+                                            <td><span class="badge bg-info text-dark">Ditinjau</span></td>
+                                        </tr>
+                                        <tr>
+                                            <td>Pengaduan</td>
+                                            <td>Michael jackson</td>
+                                            <td><span class="badge bg-success">Diterima</span></td>
+                                        </tr>
+                                    </tbody>
+                                </table>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer class="bg-success text-white py-4">
+        <div class="container">
+            <div class="row align-items-center text-center text-md-start">
+                <div class="col-md-4">
+                    <h5 class="fw-bold">RT 005 / RW 003</h5>
+                    <p class="mb-0">Kelurahan Mandiraja</p>
+                </div>
+                <div class="col-md-4 text-center my-3 my-md-0">
+                    <p class="mb-0 fst-italic">"Rukun, Peduli, dan Maju Bersama"</p>
+                </div>
+                <div class="col-md-4 text-md-end">
+                    <a class="text-white fs-4 me-3" href="#"><i class="bi bi-whatsapp"></i></a>
+                    <a class="text-white fs-4 me-3" href="#"><i class="bi bi-youtube"></i></a>
+                    <a class="text-white fs-4" href="#"><i class="bi bi-facebook"></i></a>
+                </div>
+            </div>
+            <hr />
+            <p class="text-center mb-0 small">
+                © 2026 Sistem Informasi RT 005 / RW 003. All Rights Reserved.
+            </p>
+        </div>
+    </footer>
+    <nav aria-label="Navigasi utama mobile" class="mobile-tabbar d-lg-none">
+        <a class="mobile-tab active" href="#beranda">
+            <i class="bi bi-house-fill"></i><span>Home</span>
+        </a>
+        <a class="mobile-tab" href="#profil">
+            <i class="bi bi-people-fill"></i><span>Profil</span>
+        </a>
+        <a class="mobile-tab" href="#informasi">
+            <i class="bi bi-bell-fill"></i><span>Info</span>
+        </a>
+        <a class="mobile-tab" href="#layanan">
+            <i class="bi bi-grid-fill"></i><span>Layanan</span>
+        </a>
+        <a class="mobile-tab" href="#galeri">
+            <i class="bi bi-images"></i><span>Galeri</span>
+        </a>
+    </nav>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>
