@@ -1029,6 +1029,10 @@ html[data-theme="dark"] .border-top {
     border: 1px solid #d3e1d5;
     background-image: linear-gradient(35deg, transparent 48%, rgba(95, 135, 105, .12) 49%, rgba(95, 135, 105, .12) 51%, transparent 52%);
     background-size: 48px 48px;
+    width: 100%;
+    max-width: 100%;
+    box-sizing: border-box;
+    overflow: hidden;
 }
 
 .map-placeholder>i {
@@ -1037,6 +1041,31 @@ html[data-theme="dark"] .border-top {
 
 .map-placeholder p {
     max-width: 440px;
+}
+
+.map-embed {
+    width: 100%;
+    max-width: 100%;
+    overflow: hidden;
+    border-radius: 12px;
+}
+
+.map-embed iframe {
+    display: block;
+    width: 100%;
+    max-width: 100%;
+    height: 450px;
+    border: 0;
+}
+
+@media (max-width: 768px) {
+    .map-placeholder {
+        padding: 2rem 1rem;
+    }
+
+    .map-embed iframe {
+        height: 350px;
+    }
 }
 
 html[data-theme="dark"] .map-placeholder {
